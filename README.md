@@ -53,8 +53,8 @@ Keeping the web layer and the ML layer separate means the same `inference.py` po
 
 ```bash
 # 1. Clone
-git clone https://github.com/Sailaja-Parameswari/AI-image-detector.git
-cd AI-image-detector/milestone3
+git clone https://github.com/Sailaja-Parameswari/AI_image_detector_Deeplearning01.git
+cd AI_image_detector_Deeplearning01
 
 # 2. Install
 python -m venv .venv
@@ -85,16 +85,16 @@ python parity_check.py
 
 ```
 .
-├─ AI-Image-Detector-Milestone2.ipynb   # Model training & evaluation notebook
-└─ milestone3/
-   ├─ app.py                 # Flask routes (web layer)
-   ├─ inference.py           # Model loading, preprocessing, prediction
-   ├─ parity_check.py        # App-vs-training parity test
-   ├─ requirements.txt
-   ├─ templates/index.html   # Upload form + result page
-   ├─ static/style.css
-   ├─ artifacts/             # Exported model weights + config
-   └─ docs/screenshots/      # Interface screenshots + design diagram
+├─ app.py                  # Flask routes (web layer)
+├─ inference.py            # Model loading, preprocessing, prediction
+├─ parity_check.py         # App-vs-training parity test
+├─ requirements.txt
+├─ templates/index.html    # Upload form + result page
+├─ static/style.css
+├─ artifacts/              # Exported model weights + config (model_weights.pt)
+├─ docs/screenshots/       # Interface screenshots + design diagram
+├─ AI_Deployment.md        # Deployment & testing write-up
+└─ Ai_image-detector.docx  # Deployment write-up (Word)
 ```
 
 ---
